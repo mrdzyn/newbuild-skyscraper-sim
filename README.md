@@ -1,2 +1,2 @@
 # newbuild-skyscraper-sim
-Newbuild Skyscraper Simulator Skill
+This repository is for building skyscraper simulators.
